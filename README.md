@@ -1,3 +1,27 @@
-# NanoLauncher
-Nano Launcher is an ultra-lightweight launcher for Android devices with pretty solid customization options.
-<img width="240" alt="2026-12-14-01-25-31-018" src="https://github.com/user-attachments/assets/82e56357-4d51-4725-8487-b765d275fc6a" /> <img width="240" alt="photo_2026-12-14_01-27-47" src="https://github.com/user-attachments/assets/c4f02ca9-0fdb-4660-b738-e26c15205443" /> <img width="240" alt="photo_2026-12-14_01-27-51" src="https://github.com/user-attachments/assets/060882a1-824b-46c6-b2a0-ae36dbb3e09e" />
+# Blockingo! 🟨
+
+**Blockingo** is a minimalist 8x8 block puzzle game for Android 1.5+ with no ads, in-app purchases, telemetry, or rigged RNG.
+
+## Features
+- **Ultra-lightweight (~20 KB APK):** Written in pure Java using standard Android `Canvas`, with zero third-party dependencies.
+- **Broad compatibility:** Runs smoothly on everything from **Android 1.5 Cupcake (API 3)** and **Android 2.3 Gingerbread** up to modern Android versions.
+- **100% fair RNG:** Powered by standard `java.util.Random` — no hidden difficulty spikes, bait pieces, or rigged generation.
+- **Procedural 8-bit audio:** Retro sound effects are synthesized on the fly via `AudioTrack` without any external audio files.
+- **Classic retro look:** Features an Android 1.6-inspired icon and a clean old-school UI.
+
+## Download
+<a href="https://github.com">
+  <img src="https://mywire.org" alt="Available on OldMarket" height="54">
+</a>
+
+Grab the latest ready-to-install `.apk` from the [Releases](https://github.com) page or via **OldMarket**.
+
+## Building from Source
+The project builds directly via Android SDK build-tools (`aapt`, `javac`, `dx`/`d8`, `apksigner`) without Gradle:
+
+```bash
+./build.fish
+```
+
+## License
+This project is licensed under the **GNU General Public License v3.0** — see the [LICENSE](LICENSE) file for details.
