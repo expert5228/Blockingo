@@ -10,11 +10,11 @@
 - **Classic retro look:** Features an Android 1.6-inspired icon and a clean old-school UI.
 
 ## Download
-<a href="https://github.com">
-  <img src="https://mywire.org" alt="Available on OldMarket" height="54">
+<a href="http://oldmarket.xyz/app.php?p=org.expert5.blockingo">
+  <img src="https://expert5.mywire.org/OldMR.png" alt="Available on OldMarket" height="54">
 </a>
 
-Grab the latest ready-to-install `.apk` from the [Releases](https://github.com) page or via **OldMarket**.
+Grab the latest ready-to-install `.apk` from the [Releases](https://github.com/expert5228/Blockingo/releases) page or via **OldMarket**.
 
 ## Building from Source
 The project builds directly via Android SDK build-tools (`aapt`, `javac`, `dx`/`d8`, `apksigner`) without Gradle:
