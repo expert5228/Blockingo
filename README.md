@@ -3,7 +3,7 @@
 **Blockingo** is a minimalist 8x8 block puzzle game for Android 1.5+ with no ads, in-app purchases, telemetry, or rigged RNG.
 
 ## Features
-- **Ultra-lightweight (~20 KB APK):** Written in pure Java using standard Android `Canvas`, with zero third-party dependencies.
+- **Ultra-lightweight (~28 KB APK):** Written in pure Java using standard Android `Canvas`, with zero third-party dependencies.
 - **Broad compatibility:** Runs smoothly on everything from **Android 1.5 Cupcake (API 3)** and **Android 2.3 Gingerbread** up to modern Android versions.
 - **100% fair RNG:** Powered by standard `java.util.Random` — no hidden difficulty spikes, bait pieces, or rigged generation.
 - **Procedural 8-bit audio:** Retro sound effects are synthesized on the fly via `AudioTrack` without any external audio files.
